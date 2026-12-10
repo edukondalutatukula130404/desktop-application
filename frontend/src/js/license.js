@@ -389,7 +389,9 @@ function injectStyles() {
     font-size:.85rem;font-weight:600;text-align:center;padding:9px 16px;}
   #nx-license-banner[hidden]{display:none!important;}
   @media (prefers-color-scheme:dark){
-    #nx-license-overlay .nx-lic-card{background:#1e1b2e;color:#e9e5f5;}
+    #nx-license-overlay .nx-lic-card{background:#1e1b2e;color:#e9e5f5;border-color:#352f4d;}
+    #nx-license-overlay h1{color:#f8fafc;}
+    #nx-license-overlay p{color:#cbd5e1;}
   }`;
   document.head.appendChild(s);
 }
